@@ -1,0 +1,11 @@
+data/
+output_tmp/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.vscode/
+buat_laporan.py
+laporan.docx
+*.docx
+*.tmp
